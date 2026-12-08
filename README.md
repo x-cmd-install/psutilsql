@@ -22,6 +22,16 @@ Total: **2,268** lines of code across **43** files in the top 5 languages.
 | Makefile | 14 | 0 | 7 | 1 |
 | Markdown | 0 | 186 | 81 | 1 |
 
+## OpenSSF Scorecard
+
+Overall score: **3.4 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (0/10) — Found 0/5 approved changesets -- score normalized to 0
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+
 ## Source
 
 - **Upstream**: <https://github.com/noborus/psutilsql>
@@ -30,7 +40,7 @@ Total: **2,268** lines of code across **43** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.1.1` (2026-05-22)
-- **Last commit**: 2026-10-31
+- **Last commit**: 2026-12-07
 - **Assets in release**: 15
 
 ## Popularity
@@ -39,18 +49,18 @@ Total: **2,268** lines of code across **43** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 9 · **Merged PRs**: 52 · **Open PRs**: 1 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 187
+- **Releases**: 9 · **Merged PRs**: 53 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 189
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 1 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 0 | 2 | 1 | 0 | 0 | 0 |
-| last180d | 2026-06-09 | 0 | 4 | 1 | 0 | 0 | 0 |
-| 360d | 2025-12-11 | 2 | 13 | 1 | 0 | 0 | 0 |
-| last720d | 2024-12-16 | 2 | 27 | 1 | 0 | 0 | 60 |
+| 30d | 2026-11-08 | 0 | 1 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-09 | 0 | 2 | 0 | 0 | 0 | 2 |
+| 90d | 2026-09-09 | 0 | 3 | 0 | 0 | 0 | 3 |
+| last180d | 2026-06-11 | 0 | 5 | 0 | 0 | 0 | 5 |
+| 360d | 2025-12-13 | 2 | 14 | 0 | 0 | 0 | 17 |
+| last720d | 2024-12-18 | 2 | 27 | 0 | 0 | 0 | 57 |
 
 ## Release assets
 
@@ -72,6 +82,10 @@ Total: **2,268** lines of code across **43** files in the top 5 languages.
 | [psutilsql_0.1.1_Windows_arm64.zip](https://github.com/noborus/psutilsql/releases/download/v0.1.1/psutilsql_0.1.1_Windows_arm64.zip) | 4.8 MiB | `native/win/arm64` |
 | [psutilsql_0.1.1_Windows_x86_64.zip](https://github.com/noborus/psutilsql/releases/download/v0.1.1/psutilsql_0.1.1_Windows_x86_64.zip) | 5.3 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **2** distros on [repology.org](https://repology.org/project/psutilsql). **2** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
 ## Improve this data
 
 Install metadata for psutilsql lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `psutilsql` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -81,4 +95,4 @@ Install metadata for psutilsql lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:08:34Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:37:06Z._
